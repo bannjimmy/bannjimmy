@@ -6,7 +6,15 @@
 
 
 <div align="center">
-<img src="https://i.postimg.cc/nLhGpwHw/In-Shot-20261018-232102309.png" width="100%">
+  <table>
+    <tr>
+      <td align="center" style="border: 3px solid #a9d6ff; padding: 8px;">
+        <img src="https://i.postimg.cc/8PVgHjPy/In-Shot-20261026-225057377.png"
+             width="500"
+             alt="">
+      </td>
+    </tr>
+  </table>
 </div>
 
   <a href="https://supermanbanny.atabook.org">
