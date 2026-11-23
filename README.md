@@ -20,7 +20,7 @@
   <a href="https://supermanbanny.atabook.org">
     <img src="https://img.shields.io/badge/☆--𝑨𝒕𝒂-404312?style=flat-square&labelColor=0D1117" alt="AtaBook">
   </a>
-  <a href="https://bannysupermann.straw.page">
+  <a href="">
     <img src="https://img.shields.io/badge/★--𝑺𝒕𝒓𝒂𝒘𝒑𝒂𝒈𝒓-4D6C0A?style=flat-square&labelColor=0D1117" alt="Strawpage">
   </a>
 </p>
